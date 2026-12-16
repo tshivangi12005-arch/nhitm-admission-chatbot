@@ -1,0 +1,61 @@
+{
+  "college_name": "New Horizon Institute of Technology and Management (NHITM), Thane",
+  "location": "Anand Nagar, Kavesar, Off Ghodbunder Road, Thane (W) - 400615, Maharashtra",
+  "website": "https://nhitm.ac.in/",
+  "contact": "7710095995",
+  "affiliation": "University of Mumbai (Autonomous Institute)",
+  "approval": "AICTE Approved, NAAC Grade A",
+  "intake_total": 540,
+"intake": {
+  "computer_engineering": 180,
+  "aids": 120,
+  "csd": 60,
+  "it": 60,
+  "civil": 60,
+  "mechatronics": 30,
+  "mechanical": 30
+},
+  "first_year_eligibility": {
+    "minimum_percentage": {
+      "open": 45,
+      "reserved": 40
+    },
+    "compulsory_subjects": ["Physics", "Chemistry", "Mathematics"],
+    "entrance_exams": ["MHT-CET", "JEE Main"],
+    "admission_process": "Through CAP (Centralized Admission Process) by State CET Cell, Maharashtra"
+  },
+
+  "dse_eligibility": {
+    "description": "Direct Second Year (Lateral Entry)",
+    "minimum_percentage": {
+      "open": 45,
+      "reserved": 40
+    },
+    "requirement": "Passed Diploma in Engineering and Technology in appropriate branch",
+    "entrance_exam": "No CET required",
+    "admission_process": "Through CAP based on Diploma final year marks"
+  },
+
+  "hostel": false,
+  "scholarship": "MahaDBT scholarship is available for eligible CAP admitted students",
+  
+  "branches": [
+    "Computer Engineering",
+    "Information Technology",
+    "Computer Science and Design",
+    "Artificial Intelligence and Data Science",
+    "Civil Engineering",
+    "Mechanical Engineering",
+    "Mechatronics Engineering"
+  ],
+
+  "placement": {
+    "average_package": "3 LPA to 4.5 LPA",
+    "highest_package": "12 LPA to 15 LPA",
+    "top_recruiters": ["TCS", "Infosys", "Wipro", "Accenture", "L&T Infotech"]
+  },
+
+  "fees_note": "Fees vary according to year of admission and category. Open category students pay full fees. SC/ST, OBC, EWS, VJ/NT/SBC get reimbursement as per government norms through MahaDBT."
+
+  
+}
